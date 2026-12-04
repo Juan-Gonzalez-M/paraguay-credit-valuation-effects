@@ -1,0 +1,51 @@
+\begin{table}[tbp]
+\caption{Valuation changes the sign of growth only when growth, with or without valuation, is within \BinReversalCutoff{} points of zero}\label{tab:sign}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrcccccc c@{}}
+\toprule
+\multicolumn{12}{@{}l}{\textit{Panel A. The sign reversals of the main sample and whether each survives an alternative construction}}\\
+\midrule
+Month & $g$ & $g-v$ & $v$ & $\Delta e$ (\%) & Defl. & Frozen & A & B & Chain S & Chain A & Banks \\
+\midrule
+\RevMonthOne{} & \RevGrowthOne{} & \RevGrowthNetOne{} & \RevValOne{} & \RevDeOne{} & \RevSurvOneA{} & \RevSurvOneB{} & \RevSurvOneC{} & \RevSurvOneD{} & \RevSurvOneE{} & \RevSurvOneF{} & \RevBankOne{} \\
+\RevMonthTwo{} & \RevGrowthTwo{} & \RevGrowthNetTwo{} & \RevValTwo{} & \RevDeTwo{} & \RevSurvTwoA{} & \RevSurvTwoB{} & \RevSurvTwoC{} & \RevSurvTwoD{} & \RevSurvTwoE{} & \RevSurvTwoF{} & \RevBankTwo{} \\
+\RevMonthThree{} & \RevGrowthThree{} & \RevGrowthNetThree{} & \RevValThree{} & \RevDeThree{} & \RevSurvThreeA{} & \RevSurvThreeB{} & \RevSurvThreeC{} & \RevSurvThreeD{} & \RevSurvThreeE{} & \RevSurvThreeF{} & \RevBankThree{} \\
+\RevMonthFour{} & \RevGrowthFour{} & \RevGrowthNetFour{} & \RevValFour{} & \RevDeFour{} & \RevSurvFourA{} & \RevSurvFourB{} & \RevSurvFourC{} & \RevSurvFourD{} & \RevSurvFourE{} & \RevSurvFourF{} & \RevBankFour{} \\
+\RevMonthFive{} & \RevGrowthFive{} & \RevGrowthNetFive{} & \RevValFive{} & \RevDeFive{} & \RevSurvFiveA{} & \RevSurvFiveB{} & \RevSurvFiveC{} & \RevSurvFiveD{} & \RevSurvFiveE{} & \RevSurvFiveF{} & \RevBankFive{} \\
+\RevMonthSix{} & \RevGrowthSix{} & \RevGrowthNetSix{} & \RevValSix{} & \RevDeSix{} & \RevSurvSixA{} & \RevSurvSixB{} & \RevSurvSixC{} & \RevSurvSixD{} & \RevSurvSixE{} & \RevSurvSixF{} & \RevBankSix{} \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\small
+\settowidth{\dimen0}{\textit{Panel B. Months in common with the bank-level panel (\ObsCommon{} months)}}
+\begin{tabular*}{\dimen0}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\multicolumn{4}{@{}l@{}}{\makebox[0pt][l]{\textit{Panel B. Months in common with the bank-level panel (\ObsCommon{} months)}}}\\
+\midrule
+ & System & Bank panel & Agree \\
+\midrule
+$|v|\geq \ThrLow{}$ pp & \CntCommonSystemTwoPlus{} & \CntCommonBankTwoPlus{} & \AgreeContempTwoPlus{} \\
+$|v|\geq \ThrHigh{}$ pp & \CntCommonSystemFivePlus{} & \CntCommonBankFivePlus{} & \AgreeContempFivePlus{} \\
+$|v|>|g-v|$ & \CntCommonSystemExceedsRest{} & \CntCommonBankExceedsRest{} & \AgreeContempExceedsRest{} \\
+Sign reversal & \CntCommonSystemSignRev{} & \CntCommonBankSignRev{} & \AgreeContempSignRev{} \\
+\bottomrule
+\end{tabular*}
+
+\medskip
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\multicolumn{4}{@{}l}{\textit{Panel C. Reversals by the smaller of $|g|$ and $|g-v|$, \SampleMainStart{} onward}}\\
+\midrule
+Smaller of $|g|$ and $|g-v|$ & Months & Reversals & Share of months \\
+\midrule
+$<\BinEdgeHalf{}$ pp & \CntBinA{} & \RevBinA{} & \ShrBinA{}\% \\
+$\BinEdgeHalf{}$ to $<\BinEdgeOne{}$ pp & \CntBinB{} & \RevBinB{} & \ShrBinB{}\% \\
+$\BinEdgeOne{}$ to $<\BinReversalCutoff{}$ pp & \CntBinC{} & \RevBinC{} & \ShrBinC{}\% \\
+$\BinReversalCutoff{}$ to $<\ThrHigh{}$ pp & \CntBinD{} & \RevBinD{} & \ShrBinD{}\% \\
+$\geq \ThrHigh{}$ pp & \CntBinE{} & \RevBinE{} & \ShrBinE{}\% \\
+\bottomrule
+\end{tabular}
+\tablenote{Panel A: $g$ is real credit growth, $v$ the valuation term and $\Delta e$ the twelve-month change in the exchange rate; $g$, $g-v$ and $v$ are in percentage points. The columns report whether the reversal survives, in turn, deflating the valuation term, freezing the exchange rate at its level twelve months earlier, the two extreme orderings of the decomposition (A and B), two chained versions (S, A), and whether growth and growth net of valuation also have opposite signs in the bank-level panel (n.a.: no bank data). The chained versions do not select a subset of the main months: they add \RevExtraChained{}. Panel B: counts of months in the common window; ``Agree'' is the number of months in which the system series and the bank panel fall on the same side of the criterion, with the bank panel on the main perimeter. Only \RevBothMonths{} is a reversal in both. Panel C: the \ObsMain{} months of the main sample grouped by the smaller of $|g|$ and $|g-v|$, in percentage points; the share is reversals over months in the group. Every reversal has the smaller of the two below \BinReversalCutoff{} pp (largest: \MaxMinAbsGrowthAtReversal{}). On the longer series from \SignLongStart{}, the sign differs in \SignRevLong{} of \ObsLong{} months; \SignRevPre{} of them fall in the \ObsPre{} months before \SampleMainStart{}, including two runs of \SignRunPreShort{} and \SignRunPreLong{} consecutive months. Windows are twelve-month and overlap.}
+\end{table}

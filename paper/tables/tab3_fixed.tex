@@ -1,0 +1,33 @@
+\begin{table}[tbp]
+\caption{A reconstruction of growth at a fixed base-year exchange rate closely tracks growth net of valuation}\label{tab:fixed}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\multicolumn{8}{@{}l}{\textit{Panel A. Reconstruction at the fixed exchange rate of \FixBaseYear{}}}\\
+\midrule
+ & & \multicolumn{3}{c}{Against growth net of valuation} & \multicolumn{3}{c}{Against growth at current rates} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Period & $n$ & Corr. & Max & Median & Corr. & Max & Median \\
+\midrule
+\FixFromFull{}--\FixToFull{} & \FixObsFull{} & \FixCorrNetFull{} & \FixMaxNetFull{} & \FixMedNetFull{} & \FixCorrCurFull{} & \FixMaxCurFull{} & \FixMedCurFull{} \\
+\FixFromEarly{}--\FixToEarly{} & \FixObsEarly{} & \FixCorrNetEarly{} & \FixMaxNetEarly{} & \FixMedNetEarly{} & \FixCorrCurEarly{} & \FixMaxCurEarly{} & \FixMedCurEarly{} \\
+\FixFromMiddle{}--\FixToMiddle{} & \FixObsMiddle{} & \FixCorrNetMiddle{} & \FixMaxNetMiddle{} & \FixMedNetMiddle{} & \FixCorrCurMiddle{} & \FixMaxCurMiddle{} & \FixMedCurMiddle{} \\
+\FixFromLate{}--\FixToLate{} & \FixObsLate{} & \FixCorrNetLate{} & \FixMaxNetLate{} & \FixMedNetLate{} & \FixCorrCurLate{} & \FixMaxCurLate{} & \FixMedCurLate{} \\
+\midrule
+\FixFromPre{}--\FixToPre{} & \FixObsPre{} & \FixCorrNetPre{} & \FixMaxNetPre{} & \FixMedNetPre{} & \FixCorrCurPre{} & \FixMaxCurPre{} & \FixMedCurPre{} \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}llcc@{}}
+\toprule
+\multicolumn{4}{@{}l}{\textit{Panel B. Published growth excluding the exchange-rate effect, nominal, year on year (\%)}}\\
+\midrule
+Source & Month & Published & This paper, $g-v$ nominal \\
+\midrule
+BCP, Financial Stability Report, p.~14 & \PubIefMonth{} & \PubIefValue{} & \PubIefOurs{} \\
+BCP, Monetary Policy Report, Chart~II.5 & \PubIpomMonth{} & \PubIpomValue{} & -- \\
+\bottomrule
+\end{tabular}
+\tablenote{Each row compares the series of real credit growth computed by converting foreign-currency credit at a fixed base-year exchange rate with, on the left, the system's growth net of valuation ($g-v$) and, on the right, real growth at current exchange rates ($g$). Max and Median are the largest and the median absolute difference, in percentage points; Corr. is the correlation; $n$ is the number of months. The base year of the fixed rate is \FixBaseYear{}. In \FixFromFull{}--\FixToFull{}, the largest difference against growth net of valuation falls in \FixMaxMonthNetFull{}; against growth at current rates, in \FixMaxMonthCurFull{}. Panel A uses this paper's reconstruction of the fixed-rate series, not a published one. Panel B reports the total-credit figures the BCP publishes net of the exchange-rate effect, which are nominal, next to this paper's nominal growth net of valuation ($g-v$ without the deflator) in the same month; the paper's series ends in \PubOursLastMonth{}, when that figure was \PubIpomOursLast{}\%. The two may differ in perimeter and in how the exchange-rate effect is removed, so the comparison is indicative.}
+\end{table}

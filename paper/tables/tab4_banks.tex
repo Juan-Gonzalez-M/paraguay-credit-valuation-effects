@@ -1,0 +1,56 @@
+\begin{table}[tbp]
+\caption{Valuation at the bank level is of the same order as in the aggregate of the panel, under every convention, but the months in which the panel aggregate changes sign depend on single institutions}\label{tab:banks}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\multicolumn{4}{@{}l}{\textit{Panel A. Size of valuation, bank by bank and in the aggregate of the panel}}\\
+\midrule
+ & Bank-windows & Median $|v_b|$ & P90 $|v_b|$ \\
+\midrule
+Main perimeter, symmetric (Shapley) order & \BankObsMainShapley{} & \BankMedAbsMainShapley{} & \BankPNinetyAbsMainShapley{} \\
+Main perimeter, order A & \BankObsMainOrderA{} & \BankMedAbsMainOrderA{} & \BankPNinetyAbsMainOrderA{} \\
+Main perimeter, order B & \BankObsMainOrderB{} & \BankMedAbsMainOrderB{} & \BankPNinetyAbsMainOrderB{} \\
+\addlinespace
+Full pro forma perimeter, symmetric order & \BankObsProformaShapley{} & \BankMedAbsProformaShapley{} & \BankPNinetyAbsProformaShapley{} \\
+\midrule
+Aggregate of the same panel, main perimeter & \SysObsMain{} & \SysMedAbsMain{} & \SysPNinetyAbsMain{} \\
+Aggregate of the same panel, pro forma perimeter & \SysObsProforma{} & \SysMedAbsProforma{} & \SysPNinetyAbsProforma{} \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\multicolumn{3}{@{}l}{\textit{Panel B. Months in which the aggregate of the panel changes sign with valuation, main perimeter}}\\
+\midrule
+ & Months & Main months kept \\
+\midrule
+All institutions & \DivAggChanges{} & \DivAggChanges{} \\
+Without the largest institution at the start of the panel & \DivAggChangesNoLargest{} & \DivKeptNoLargest{} \\
+Without the largest bank twelve months earlier, in each window & \DivAggChangesNoLargestWindow{} & \DivKeptNoLargestWindow{} \\
+Each of the \DivLooN{} institutions removed in turn (range) & \DivLooMin{}--\DivLooMax{} & \DivLooKeptMin{}--\DivLooKeptMax{} \\
+\quad of which, the only one whose removal keeps none & \DivAggChangesNoKey{} & \DivKeptNoKey{} \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\multicolumn{4}{@{}l}{\textit{Panel C. Share $S_t$ of eligible credit in banks whose growth changes sign with valuation}}\\
+\midrule
+ & Median $S_t$ & P90 $S_t$ & Months $S_t\geq 0.5$ \\
+\midrule
+Main perimeter & \DivMedS{} & \DivPNinetyS{} & \DivMonthsHalf{} \\
+Pro forma perimeter & \DivMedSProforma{} & \DivPNinetySProforma{} & \DivMonthsHalfProforma{} \\
+Exchange rate frozen at $t-12$ & \DivRobFrozenMedS{} & \DivRobFrozenPNinetyS{} & \DivRobFrozenMonthsHalf{} \\
+Valuation deflated & \DivRobDeflMedS{} & \DivRobDeflPNinetyS{} & \DivRobDeflMonthsHalf{} \\
+Buying instead of midpoint rate & \DivRobBuyMedS{} & \DivRobBuyPNinetyS{} & \DivRobBuyMonthsHalf{} \\
+Without the largest institution & -- & -- & \DivMonthsHalfNoLargest{} \\
+Without the second-largest institution & -- & -- & \DivMonthsHalfNoSecond{} \\
+Without the third-largest institution & -- & -- & \DivMonthsHalfNoThird{} \\
+Each institution removed in turn (range) & -- & -- & \DivSLooMin{}--\DivSLooMax{} \\
+\quad removals that keep the episode as divergence & -- & -- & \DivJointLooKept{} of \DivSLooN{} \\
+\bottomrule
+\end{tabular}
+\tablenote{Panel A: $v_b$ is the valuation term of bank $b$ in a twelve-month window, in percentage points of the bank's credit twelve months earlier. On the main perimeter, windows are built on the institutions that existed at each date and a merger is consolidated only in the windows that straddle it; the pro forma perimeter applies every merger to all dates. Orders A and B value the exchange-rate change at the closing and at the opening foreign-currency volume, respectively, so that the cross term goes entirely to valuation in A and entirely to volume in B; the symmetric order averages them. The last two rows give the same statistic for the aggregate of the panel, in months. Windows overlap and bank-windows are not independent. Panel B: months, from \DivStart{} to \DivEnd{}, in which the panel aggregate $g$ and $g-v$ have opposite signs, with all eligible institutions and with one institution removed; ``main months kept'' counts how many of the \DivAggChanges{} months of the full panel are still among them. The institution with the largest credit at the start of the panel is removed with its later mergers consolidated; the bank removed in each window is the one whose credit twelve months earlier, the balance that weights the aggregate, is largest. \DivLooAllKept{} of the \DivLooN{} single removals keep all \DivAggChanges{} months. Without the institution in the last row, the aggregate changes sign only in \DivNoKeyList{}. Panel C: $S_t$ as in Figure~\ref{fig:divergence}, over the \DivObs{} months from \DivStart{} to \DivEnd{}; the largest, second and third largest institutions are ranked by credit at the start of the panel, and the largest is removed with its later mergers consolidated. Removing each of the \DivSLooN{} institutions in turn leaves between \DivSLooMin{} and \DivSLooMax{} such months, and every one of these removals keeps all \DivMonthsHalf{} months of the full panel. Divergence also requires the panel aggregate to keep its sign: \DivJointLooKept{} of the \DivSLooN{} removals keep both conditions in all \DivMonthsHalf{} months; in the other \DivJointLooBroken{} the aggregate itself changes sign in \CaseMonthLong{}, when its growth with all banks was \DivAggGrowthApr{}\%, and in \DivJointLooBrokenAll{} of them in all \DivMonthsHalf{} months.}
+\end{table}

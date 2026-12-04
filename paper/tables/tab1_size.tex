@@ -1,0 +1,60 @@
+\begin{table}[tbp]
+\caption{Valuation moves real credit growth by several points in a typical month but averages close to zero}\label{tab:size}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\multicolumn{3}{@{}l}{\textit{Panel A. Size of the valuation term $v$, by sample start}}\\
+\midrule
+ & \SampleMainStart{} onward (main) & \SampleSixStart{} onward \\
+\midrule
+Months $n$ & \ObsMain{} & \ObsSix{} \\
+Median $|v|$ (pp) & \MedAbsValMain{} & \MedAbsValSix{} \\
+90th percentile of $|v|$ (pp) & \PNinetyAbsValMain{} & \PNinetyAbsValSix{} \\
+Mean $v$ (pp) & \MeanValMain{} & \MeanValSix{} \\
+Months with $|v|\geq \ThrLow{}$ pp & \CntTwoPlusMain{} (\ShrTwoPlusMain{}\%) & \CntTwoPlusSix{} (\ShrTwoPlusSix{}\%) \\
+Months with $|v|\geq \ThrHigh{}$ pp & \CntFivePlusMain{} (\ShrFivePlusMain{}\%) & \CntFivePlusSix{} (\ShrFivePlusSix{}\%) \\
+Months with $|v|>|g-v|$ & \CntExceedsRestMain{} (\ShrExceedsRestMain{}\%) & \CntExceedsRestSix{} (\ShrExceedsRestSix{}\%) \\
+Months with sign reversal & \SignRevMain{} & \SignRevSix{} \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textit{Panel B. Sample restrictions, alternative measures and subperiods}}\\
+\midrule
+ & $n$ & Median $|v|$ & P90 $|v|$ & Reversals & Median $|v|/|g-v|$ \\
+\midrule
+Main sample & \ObsMain{} & \MedAbsValMain{} & \PNinetyAbsValMain{} & \SignRevMain{} & -- \\
+Excluding bases \NoAvgBaseFrom{}--\NoAvgBaseTo{} \BaseAverageYear{} & \ObsNoTwoThousandTwo{} & \MedAbsValNoTwoThousandTwo{} & \PNinetyAbsValNoTwoThousandTwo{} & \SignRevNoTwoThousandTwo{} & -- \\
+Excluding windows at unexplained jumps & \ObsNoJumps{} & \MedAbsValNoJumps{} & \PNinetyAbsValNoJumps{} & \SignRevNoJumps{} & -- \\
+\quad only windows that span a jump & \ObsNoJumpsStrict{} & \MedAbsValNoJumpsStrict{} & \PNinetyAbsValNoJumpsStrict{} & \SignRevNoJumpsStrict{} & -- \\
+\addlinespace
+Order A (cross term in valuation) & \ObsMain{} & \ConvMedAbsOrderA{} & \ConvPNinetyAbsOrderA{} & \ConvSignRevOrderA{} & -- \\
+Order B (cross term in volume) & \ObsMain{} & \ConvMedAbsOrderB{} & \ConvPNinetyAbsOrderB{} & \ConvSignRevOrderB{} & -- \\
+Chained, symmetric & \ObsMain{} & \ConvMedAbsChainedS{} & \ConvPNinetyAbsChainedS{} & \ConvSignRevChainedS{} & -- \\
+Chained, order A & \ObsMain{} & \ConvMedAbsChainedA{} & \ConvPNinetyAbsChainedA{} & \ConvSignRevChainedA{} & -- \\
+Valuation deflated, $(P_0/P_1)\,v$ & \ObsMain{} & \DeflMedAbsVal{} & \DeflPNinetyAbsVal{} & \RevCountDeflated{} & -- \\
+Gap to growth at the rate of $t-12$ & \ObsMain{} & \FrozenMedAbsGap{} & \FrozenPNinetyAbsGap{} & \RevCountFrozen{} & -- \\
+\addlinespace
+\LabelEarlyPeriod{} & \ObsEarlyPeriod{} & \MedAbsValEarlyPeriod{} & \PNinetyAbsValEarlyPeriod{} & \SignRevEarlyPeriod{} & \MedRatioEarlyPeriod{} \\
+\LabelMiddlePeriod{} & \ObsMiddlePeriod{} & \MedAbsValMiddlePeriod{} & \PNinetyAbsValMiddlePeriod{} & \SignRevMiddlePeriod{} & \MedRatioMiddlePeriod{} \\
+\LabelLatePeriod{} & \ObsLatePeriod{} & \MedAbsValLatePeriod{} & \PNinetyAbsValLatePeriod{} & \SignRevLatePeriod{} & \MedRatioLatePeriod{} \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textit{Panel C. Terciles of the twelve-month change in the exchange rate $\Delta e$, \SampleMainStart{} onward}}\\
+\midrule
+ & $n$ & Mean $v$ & Median $|v|$ & Reversals \\
+\midrule
+Lowest third of $\Delta e$ (appreciation) & \ObsAppreciationTercile{} & \MeanValAppreciationTercile{} & \MedAbsValAppreciationTercile{} & \SignRevAppreciationTercile{} \\
+Middle third & \ObsCentralTercile{} & \MeanValCentralTercile{} & \MedAbsValCentralTercile{} & \SignRevCentralTercile{} \\
+Highest third (depreciation) & \ObsDepreciationTercile{} & \MeanValDepreciationTercile{} & \MedAbsValDepreciationTercile{} & \SignRevDepreciationTercile{} \\
+\bottomrule
+\end{tabular}
+\tablenote{$v$ is the valuation term: the part of twelve-month real growth of private credit that comes from revaluing foreign-currency balances at the change in the exchange rate, in percentage points of the credit stock twelve months earlier. $g$ is real growth, so $g-v$ is growth net of valuation. A reversal is a month in which $g$ and $g-v$ have opposite signs. Windows are twelve-month and overlap: months are not independent observations. The ratio $|v|/|g-v|$ leaves out months with $|g-v|$ below \RatioExclThreshold{} pp. The first restriction drops the \CntNoAvgWindows{} windows with base months in \NoAvgBaseFrom{}--\NoAvgBaseTo{} \BaseAverageYear{}, the last months valued at average exchange rates. The jump exclusion drops every window that contains one of the \CntJumpMonths{} months of unexplained level change in the \JumpFirstYear{}--\JumpLastYear{} series or starts in it; the row below it drops only the windows whose span contains the change. All of them fall in the early years. The alternative measures replace $v$ in the columns $|v|$ by the term named in the row: orders A and B put the whole cross term in valuation or in volume, the chained versions add monthly decompositions over the twelve months, the deflated term is $(P_0/P_1)\,v$, and the gap is $|g-g^{fx}|$, with $g^{fx}$ real growth with foreign-currency credit valued at the exchange rate of twelve months earlier; their reversals compare $g$ with $g$ net of that term. In the subperiod rows, the median ratio $|v|/|g-v|$ excluding the jump windows is \RatioNoJumpsEarlyPeriod{} in \LabelEarlyPeriod{} (\CntRatioNoJumpsEarlyPeriod{} months), \RatioNoJumpsMiddlePeriod{} in \LabelMiddlePeriod{} and unchanged in \LabelLatePeriod{}; with the deflated term it is \RatioDeflEarlyPeriod{}, \RatioDeflMiddlePeriod{} and \RatioDeflLatePeriod{}. $n$ is the number of months.}
+\end{table}
