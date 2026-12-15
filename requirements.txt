@@ -1,0 +1,5 @@
+# Versions that produced the pinned results (Python 3.9.6); other versions may change the last digits of the pinned files
+pandas==2.3.3
+numpy==2.0.2
+openpyxl==3.1.5
+matplotlib==3.9.4
